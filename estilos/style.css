@@ -27,7 +27,7 @@
 
 body,
 html {
-    background-color: #1d1d1d;
+    background-image: linear-gradient(to top, #737373, #0a0a0a);
     height: 100vh;
     width: 100vw;
 }
@@ -38,20 +38,24 @@ main {
     width: 100vw;
 }
 
+div {
+    text-align: center;
+}
+
 section#login {
     position: absolute;
     top: 50%;
     left: 50%;
-    transform: translate(-50%, -50%);
+
     overflow: hidden;
 
     background-color: white;
-    height: 500px;
+    height: 515px;
     width: 250px;
     border-radius: 20px;
-
     box-shadow: 0px 0px 5px #737373;
 
+    transform: translate(-50%, -50%);
     transition: width .4s, heigth .4s;
     transition-timing-function: ease;
 }
@@ -68,4 +72,76 @@ section#login>div#formulario {
     display: block;
     padding: 10px;
 
+}
+
+div.campo>label {
+    display: none;
+}
+
+div.campo>span {
+    color: rgb(73, 70, 70);
+    font-size: 2em;
+    width: 40px;
+    padding: 5px;
+}
+
+div.campo>input {
+    background-color: #d3cece;
+    font-size: 1em;
+    width: calc(100% - 45px);
+
+    height: 97%;
+    border: none;
+    border-radius: 10px;
+    transform: translateY(-10px);
+}
+
+form>div.campo {
+    background-color: #d4cece;
+    width: 100%;
+    display: block;
+    height: 40px;
+    border-radius: 10px;
+    margin: 5px 0px;
+}
+
+form>input[type=submit] {
+    display: block;
+    font-size: 1em;
+    width: 100%;
+    height: 40px;
+    background-color: #737373;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+form>input[type=submit]:hover {
+    background-color: #2c2b2b;
+}
+
+form>a.botao {
+    display: block;
+    text-align: center;
+    font-size: 1em;
+    width: 100%;
+    height: 40px;
+    background-color: #d4cece;
+    border: 1px solid black;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #464343;
+    padding-top: 5px;
+    margin-top: 5px;
+
+}
+
+form>a.botao:hover {
+    background-color: #2c2b2b;
+    color: #e7e1e1;
+}
+
+form>a.botao>span {
+    font-size: 1em;
 }

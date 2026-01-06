@@ -2,12 +2,9 @@
 
 @media screen and (min-width: 768px) and (max-width: 992px) {
 
-    body {
-        background-image: linear-gradient(to top, #737373, #0a0a0a);
-    }
-
     section#login {
         width: 80vw;
+        height: 300px;
     }
 
     section#login div#imagem {
@@ -23,12 +20,10 @@
 }
 
 @media screen and (min-width: 992px) {
-    body {
-        background-image: linear-gradient(to top, #737373, #0a0a0a);
-    }
 
     section#login {
         width: 970px;
+        height: 360px;
     }
 
     section#login div#imagem {
@@ -40,5 +35,9 @@
     section#login div#formulario {
         float: right;
         width: 50%;
+    }
+
+    div#formulario>p {
+        margin: 30px 0px;
     }
 }
